@@ -1,0 +1,14 @@
+[
+  {
+    "inputs": [
+      {"internalType": "string", "name": "_patient", "type": "string"},
+      {"internalType": "string", "name": "_organ", "type": "string"},
+      {"internalType": "string", "name": "_urgency", "type": "string"},
+      {"internalType": "string", "name": "_bloodGroup", "type": "string"}
+    ],
+    "name": "addRequest",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]
